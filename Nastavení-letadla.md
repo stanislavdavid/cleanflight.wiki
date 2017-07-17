@@ -43,11 +43,27 @@ Originální resource
 
 Po úpravě
 
-resource MOTOR 1 A06
-resource MOTOR 2 A07
-resource SERVO 1 A11
-resource SERVO 2 A12
-resource SERVO 3 B08
-resource SERVO 4 B09
-resource SERVO 5 A02
-resource SERVO 6 A03
+    resource MOTOR 1 A06
+    resource MOTOR 2 A07
+    resource SERVO 1 A11
+    resource SERVO 2 A12
+    resource SERVO 3 B08
+    resource SERVO 4 B09
+    resource SERVO 5 A02
+    resource SERVO 6 A03
+
+výtah nastavení flaperonů
+
+    # mixer
+    mixer CUSTOMAIRPLANE
+    mmix reset
+    mmix 0 1.000 0.000 0.000 0.000
+    smix reset
+    smix 0 2 0 100 0 0 100 0  #Left Aileron
+    smix 1 3 0 100 0 0 100 0  #Right Aileron
+    smix 2 4 2 100 0 0 100 0  #Rudder
+    smix 3 5 1 100 0 0 100 0  #Elevator
+    smix 4 2 9 -30 0 0 100 0  #Left Flapperon
+    smix 5 3 9 30 0 0 100 0  #Right Flapperon
+
+Rules 4 and 5 give flapperon functionality to the servos 2 and 3 using AUX 2 at 30%.
