@@ -4,78 +4,42 @@ Zdroje: [Issue 1323](https://github.com/cleanflight/cleanflight/issues/1323)
 
 Originální resource
 
-`resource BEEPER 1 C15`
-
-`resource MOTOR 1 A06`
-
-`resource MOTOR 2 A07`
-
-`resource MOTOR 3 A11`
-
-`resource MOTOR 4 A12`
-
-`resource MOTOR 5 B08`
-
-`resource MOTOR 6 B09`
-`resource MOTOR 7 A02`
-
-`resource MOTOR 8 A03`
-
-`resource PPM 1 A00`
-
-`resource PWM 1 A00`
-
-`resource PWM 2 A01`
-
-`resource PWM 3 B11`
-
-`resource PWM 4 B10`
-
-`resource PWM 5 B04`
-
-`resource PWM 6 B05`
-
-`resource PWM 7 B00`
-
-`resource PWM 8 B01`
-
-`resource SONAR_TRIGGER 1 B00`
-
-`resource SONAR_ECHO 1 B01`
-
-`resource SERIAL_TX 1 A09`
-
-`resource SERIAL_TX 2 A14`
-
-`resource SERIAL_TX 3 B10`
-
-`resource SERIAL_TX 11 B05`
-
-`resource SERIAL_TX 12 B01`
-
-`resource SERIAL_RX 1 A10`
-
-`resource SERIAL_RX 2 A15`
-
-`resource SERIAL_RX 3 B11`
-
-`resource SERIAL_RX 11 B04`
-
-`resource SERIAL_RX 12 B00`
-
-
-`resource I2C_SCL 1 B06`
-
-
-`resource I2C_SDA 1 B07`
-
-`resource LED 1 B03`
-
-`resource SPI_SCK 2 B13`
-
-`resource SPI_MISO 2 B14`
-
-`resource SPI_MOSI 2 B15`
+    resource BEEPER 1 C15
+    resource MOTOR 1 A06
+    resource MOTOR 2 A07
+    resource MOTOR 3 A11
+    resource MOTOR 4 A12
+    resource MOTOR 5 B08
+    resource MOTOR 6 B09
+    resource MOTOR 7 A02
+    resource MOTOR 8 A03
+    resource PPM 1 A00
+    resource PWM 1 A00
+    resource PWM 2 A01
+    resource PWM 3 B11
+    resource PWM 4 B10
+    resource PWM 5 B04
+    resource PWM 6 B05
+    resource PWM 7 B00
+    resource PWM 8 B01
+    resource SONAR_TRIGGER 1 B00
+    resource SONAR_ECHO 1 B01
+    resource SERIAL_TX 1 A09
+    resource SERIAL_TX 2 A14
+    resource SERIAL_TX 3 B10
+    resource SERIAL_TX 11 B05
+    resource SERIAL_TX 12 B01
+    resource SERIAL_RX 1 A10
+    resource SERIAL_RX 2 A15
+    resource SERIAL_RX 3 B11
+    resource SERIAL_RX 11 B04
+    resource SERIAL_RX 12 B00
+    resource I2C_SCL 1 B06
+    resource I2C_SDA 1 B07
+    resource LED 1 B03
+    resource SPI_SCK 2 B13
+    resource SPI_MISO 2 B14
+    resource SPI_MOSI 2 B15
 
 Po úpravě
 
