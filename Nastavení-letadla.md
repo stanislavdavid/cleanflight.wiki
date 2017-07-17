@@ -43,4 +43,11 @@ Originální resource
 
 Po úpravě
 
-
+resource MOTOR 1 A06
+resource MOTOR 2 A07
+resource SERVO 1 A11
+resource SERVO 2 A12
+resource SERVO 3 B08
+resource SERVO 4 B09
+resource SERVO 5 A02
+resource SERVO 6 A03
